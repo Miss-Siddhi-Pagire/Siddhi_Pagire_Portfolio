@@ -30,14 +30,20 @@ const Hero = () => {
               <Button 
                 size="lg" 
                 className="bg-gradient-primary hover:shadow-glow transition-all duration-300"
+                asChild
               >
-                Download Resume
-                <Download className="ml-2 h-5 w-5" />
+                <a href="/resume.pdf" download="Siddhi_Pagire_Resume.pdf">
+                  Download Resume
+                  <Download className="ml-2 h-5 w-5" />
+                </a>
               </Button>
               <Button 
                 size="lg" 
                 variant="outline"
                 className="border-primary text-primary hover:bg-primary hover:text-primary-foreground transition-all duration-300"
+                onClick={() => {
+                  document.querySelector("#projects")?.scrollIntoView({ behavior: "smooth" });
+                }}
               >
                 View Projects
                 <ArrowRight className="ml-2 h-5 w-5" />
