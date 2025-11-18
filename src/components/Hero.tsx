@@ -4,7 +4,7 @@ import profileImage from "@/assets/profile-portrait.jpg";
 
 const Hero = () => {
   return (
-    <section className="min-h-screen flex items-center justify-center bg-gradient-subtle px-4 py-20">
+    <section id="home" className="min-h-screen flex items-center justify-center bg-gradient-subtle px-4 py-20">
       <div className="container max-w-6xl mx-auto">
         <div className="grid md:grid-cols-2 gap-12 items-center">
           {/* Text Content */}
