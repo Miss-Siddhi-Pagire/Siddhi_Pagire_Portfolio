@@ -1,7 +1,10 @@
+import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Mail, Phone, Linkedin, Github, MapPin } from "lucide-react";
+import ContactFormDialog from "./ContactFormDialog";
 
 const Contact = () => {
+  const [isContactFormOpen, setIsContactFormOpen] = useState(false);
   const contactInfo = [
     {
       icon: Mail,
@@ -85,18 +88,21 @@ const Contact = () => {
                 <Button
                   size="lg"
                   className="bg-gradient-primary hover:shadow-glow transition-all duration-300"
-                  asChild
+                  onClick={() => setIsContactFormOpen(true)}
                 >
-                  <a href="mailto:siddhipagire825@gmail.com">
-                    <Mail className="mr-2 h-5 w-5" />
-                    Send Message
-                  </a>
+                  <Mail className="mr-2 h-5 w-5" />
+                  Send Message
                 </Button>
               </div>
             </div>
           </div>
         </div>
       </div>
+      
+      <ContactFormDialog 
+        open={isContactFormOpen} 
+        onOpenChange={setIsContactFormOpen} 
+      />
     </section>
   );
 };
