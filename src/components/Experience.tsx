@@ -3,18 +3,25 @@ import { Briefcase } from "lucide-react";
 const Experience = () => {
   const experiences = [
     {
-      role: "Data Analytics Intern",
-      company: "Infosys Springboard",
-      period: "Sept 2025 – Present",
-      description: "Working on real-time data analytics tasks and visualization modules.",
-      current: true,
-    },
-    {
       role: "MERN Stack Intern (Teaching Assistant)",
       company: "Road To Code",
       period: "Aug 2025 – Present",
       description: "Supporting students with MERN concepts, real projects, and debugging.",
       current: true,
+    },
+    {
+      role: "Intern – Employability Skills & Digital Literacy with AI",
+      company: "Edunet Foundation – AICTE",
+      period: "14th Nov 2025 – 26th Dec 2025",
+      description: "Selected for a 6-week internship through the Edunet Foundation leveraging the SkillsBuild program. Working on project-based tasks, attending technical sessions, and completing self-paced learning on SkillsBuild. Includes weekly mentor sessions, Q&A, and a final project presentation (PPT).",
+      current: true,
+    },
+    {
+      role: "Data Analytics Intern",
+      company: "Infosys Springboard",
+      period: "Sept 2025 – Nov 2025",
+      description: "Working on real-time data analytics tasks and visualization modules.",
+      current: false,
     },
     {
       role: "Web Development Intern",

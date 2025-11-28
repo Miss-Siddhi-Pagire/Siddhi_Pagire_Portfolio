@@ -84,16 +84,7 @@ const Contact = () => {
                 <p className="text-muted-foreground">Maharashtra, India</p>
               </div>
 
-              <div className="pt-6">
-                <Button
-                  size="lg"
-                  className="bg-gradient-primary hover:shadow-glow transition-all duration-300"
-                  onClick={() => setIsContactFormOpen(true)}
-                >
-                  <Mail className="mr-2 h-5 w-5" />
-                  Send Message
-                </Button>
-              </div>
+              
             </div>
           </div>
         </div>
